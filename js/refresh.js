@@ -1,0 +1,5 @@
+function refreshApp(){
+
+    showPage("dashboard");
+
+}
